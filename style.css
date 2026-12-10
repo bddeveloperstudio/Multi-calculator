@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #070d19; color: #f1f5f9; min-height: 100vh; }
+.top { background: #0d172a; padding: 16px 20px; border-bottom: 1px solid #1e293b; }
+.top h1 { font-size: 1.25rem; }
+.top small { color: #94a3b8; font-size: 0.82rem; }
+.wrap { max-width: 720px; margin: 20px auto; padding: 0 14px; }
+.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px; }
+.tabs button { padding: 10px 8px; border-radius: 8px; border: 1px solid #253349; background: #0d172a; color: #cbd5e1; font-weight: 700; cursor: pointer; font-size: 0.82rem; }
+.tabs button.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+.box { display: none; background: #0d172a; border: 1px solid #1e293b; border-radius: 12px; padding: 18px; }
+.box.active { display: block; }
+.box h2 { font-size: 1.08rem; margin-bottom: 12px; color: #93c5fd; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem; color: #cbd5e1; }
+input { padding: 10px; border-radius: 8px; border: 1px solid #334155; background: #070d19; color: #fff; font-size: 0.92rem; }
+button#calcLoan, button#calcHealth, button#calcAge, button#calcBill { background: #2563eb; color: #fff; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.res { margin-top: 14px; background: #070d19; border: 1px solid #1e293b; border-radius: 10px; padding: 12px; line-height: 1.7; font-size: 0.9rem; color: #e2e8f0; }
+@media (max-width: 600px) { .tabs { grid-template-columns: 1fr 1fr; } .grid2 { grid-template-columns: 1fr; } }
